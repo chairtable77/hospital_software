@@ -1,0 +1,3 @@
+https://getcomposer.org/download/
+
+we have to download composer to isntall differnt packaegs  
